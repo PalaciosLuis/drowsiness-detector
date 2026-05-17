@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model and generated assets
+assets/face_landmarker.task
+assets/alarm.wav
+
+# Tooling
+.atl/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
